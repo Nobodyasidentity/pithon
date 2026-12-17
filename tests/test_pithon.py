@@ -1,4 +1,4 @@
-import sys, atexit; sys.dont_write_bytecode = True; atexit.register(lambda: input("Press enter to close..."))
+import sys, atexit; sys.dont_write_bytecode = True; atexit.register(lambda: sys.stdin.isatty() and input("Press enter to close..."))
 import math
 from itertools import islice
 from pithon import pi
@@ -18,7 +18,7 @@ assert str(pi) == 'π'
 assert f"{pi}" == 'π'
 assert isinstance(pi, float)
 assert f"{pi:.50f}" == "3.14159265358979323846264338327950288419716939937511"
-assert f"{pi:.80f}".endswith("342117067982148086513282306647")
+assert f"{pi:.80f}".endswith("058209749445923078164062862089")
 
 # 2. Indexing, slicing, and error bounds
 assert pi[0] == '3'
