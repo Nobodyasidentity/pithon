@@ -5,7 +5,7 @@ A single-variable Python module exposing an arbitrary-precision `pi` object that
 ## Installation
 
 ```bash
-pip install git+https://github.com/Nobodyasidentity/pithon.git
+pip install exact-pi
 ```
 
 Or clone and install locally:
