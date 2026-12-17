@@ -5,13 +5,13 @@ A single-variable Python module exposing an arbitrary-precision `pi` object that
 ## Installation
 
 ```bash
-pip install git+https://github.com<your-username>/pithon.git
+pip install git+https://github.com/Nobodyasidentity/pithon.git
 ```
 
 Or clone and install locally:
 
 ```bash
-git clone https://github.com<your-username>/pithon.git
+git clone https://github.com/Nobodyasidentity/pithon.git
 cd pithon
 pip install -e .
 ```

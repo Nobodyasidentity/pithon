@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -9,18 +9,32 @@ description = "Arbitrary-precision π constant with exact digit indexing, BBP he
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
+authors = [
+    { name = "Nobodyasidentity" }
+]
+keywords = ["pi", "math", "arbitrary-precision", "mpfr", "gmpy2", "bbp"]
 dependencies = [
     "gmpy2>=2.1.5",
 ]
 classifiers = [
-    "Programming Language :: Python :: 3",
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Scientific/Engineering :: Mathematics",
 ]
 
 [project.urls]
 Homepage = "https://github.com/Nobodyasidentity/pithon"
 Repository = "https://github.com/Nobodyasidentity/pithon"
+Issues = "https://github.com/Nobodyasidentity/pithon/issues"
 
 [tool.setuptools]
 py-modules = ["pithon"]
