@@ -37,7 +37,7 @@ class π(float):
         if isinstance(k, slice):
             if k.stop is None: raise ValueError("Slice requires an upper bound.")
             if k.stop < 0 or (k.start is not None and k.start < 0): raise IndexError("Negative index unsupported.")
-            self.__ensure_digits__(k.stop)
+            self.__ensure_digits__(max(k.stop, (k.start + 1) if k.start is not None else 0))
             return self.__cache__[k]
         if isinstance(k, int):
             if k < 0: raise IndexError("Negative index unsupported.")

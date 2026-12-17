@@ -27,7 +27,7 @@ assert pi[1] == '1'
 assert pi[2] == '4'
 assert pi[:10] == "3141592653"
 assert pi[1:6] == "14159"
-assert pi[10:0:-2] == "52941"  # Negative step on valid positive bounds
+assert pi[10:0:-2] == "55254"  # Negative step on valid positive bounds
 assert_raises(IndexError, lambda: pi[-1])
 assert_raises(IndexError, lambda: pi[-5:5])
 assert_raises(IndexError, lambda: pi[0:-1])
