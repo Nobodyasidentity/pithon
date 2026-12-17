@@ -38,11 +38,11 @@ class π(float):
             if k.stop is None: raise ValueError("Slice requires an upper bound.")
             if k.stop < 0 or (k.start is not None and k.start < 0): raise IndexError("Negative index unsupported.")
             self.__ensure_digits__(k.stop)
-            return self.__cache[k]
+            return self.__cache__[k]
         if isinstance(k, int):
             if k < 0: raise IndexError("Negative index unsupported.")
             self.__ensure_digits__(k + 1)
-            return self.__cache[k]
+            return self.__cache__[k]
         raise TypeError("Indices must be integers or slices.")
 
     def __iter__(self) -> Iterator[str]:
@@ -50,7 +50,7 @@ class π(float):
         i, step = 0, 1024
         while True:
             self.__ensure_digits__(i + step)
-            yield from self.__cache[i:i + step]
+            yield from self.__cache__[i:i + step]
             i += step
 
     def find(self, seq: str | int, max_digits: int = 1_000_000) -> int:
