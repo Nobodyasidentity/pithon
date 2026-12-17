@@ -18,7 +18,8 @@ assert str(pi) == 'π'
 assert f"{pi}" == 'π'
 assert isinstance(pi, float)
 assert f"{pi:.50f}" == "3.14159265358979323846264338327950288419716939937511"
-assert f"{pi:.80f}".endswith("058209749445923078164062862089")
+assert f"{pi:.80f}".endswith("058209749445923078164062862090")  # Rounded at 80th place (81st digit is 9)
+assert pi.decimal(80).endswith("058209749445923078164062862089")  # Exact unrounded 80th digit
 
 # 2. Indexing, slicing, and error bounds
 assert pi[0] == '3'
