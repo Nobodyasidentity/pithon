@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pithon"
+name = "exact-pi"
 version = "0.1.0"
 description = "Arbitrary-precision π constant with exact digit indexing, BBP hex jump, search, streaming, and MPFR math."
 readme = "README.md"
